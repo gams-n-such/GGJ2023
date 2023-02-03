@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "{B7602D43-4B1F-D6E3-23BE-7AAAE20AEF4D}",
+	"EngineAssociation": "5.1",
 	"Category": "",
 	"Description": "",
 	"Modules": [
@@ -18,5 +18,10 @@
 				"Editor"
 			]
 		}
+	],
+	"TargetPlatforms": [
+		"LinuxArm64",
+		"Windows",
+		"Linux"
 	]
 }
