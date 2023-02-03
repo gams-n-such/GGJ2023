@@ -1,4 +1,13 @@
+# Visual Studio 2015 user specific files
+.vs/
+.vsconfig
 
+# Rider
+.idea/
+
+# Compiled Object files
+*.slo
+*.lo
 *.o
 *.obj
 
