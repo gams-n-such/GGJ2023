@@ -79,3 +79,4 @@ Content/Developers/*
 Config/DefaultEditorPerProjectUserSettings.ini
 Platforms/HoloLens/Config/HoloLensEngine.ini
 .build/
+.assets/
